@@ -6,7 +6,7 @@
 </p>
 
 - 🌱 Currently exploring **DevOps** — Docker, Jenkins, CI/CD pipelines, and infra automation
-- 💻 Comfortable across **Java, Python, and MATLAB**, with hands-on full-stack (MERN) project experience
+- 💻 Comfortable across **Java, Python, JavaScript and MATLAB**, with hands-on full-stack (MERN) project experience
 - 🐧 Daily driver: **Fedora Linux** (dual-boot with Windows)
 - 🔬 Working on an R&D project on **Spider Monkey Optimization for Wireless Sensor Networks**
 - 📫 Reach me at **saswatamaity017@gmail.com**
