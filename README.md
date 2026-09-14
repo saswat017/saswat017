@@ -43,7 +43,4 @@
 <a href="https://www.postman.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="postman" width="40" height="40"/></a>
 </p>
 
-<h3 align="left">GitHub Streak:</h3>
-<p align="left">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=saswat017&theme=dark" alt="saswat017" />
-</p>
+
